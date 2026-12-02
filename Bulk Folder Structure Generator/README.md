@@ -14,3 +14,9 @@ Create the selected structure using safe path operations.
 Report existing paths, invalid entries, and files that could not be created.
 
 other features
+1.Dry-run perview+confirm
+2.rollback/undo button
+3.folder count &summary report
+4.template save/load
+5.date/name variable
+
