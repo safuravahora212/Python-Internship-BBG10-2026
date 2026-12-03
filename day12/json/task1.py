@@ -1,0 +1,10 @@
+import requests
+
+response = requests.get("https://jsonplaceholder.typicode.com/todos")
+todos = response.json()
+
+for todo in todos[:5]:
+    print("ID:", todo["id"])
+    print("Title:", todo["title"])
+    print("Completed:", todo["completed"])
+    print("---")
