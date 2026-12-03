@@ -25,3 +25,9 @@ other features:-
 5.date/name variable: If you write {date}, it will automatically become today's date.
 
 References:-
+
+[1] YouTube - "Bulk Create Folders (and Subfolders) Using Excel List"
+    https://www.youtube.com/results?search_query=bulk+create+folders+using+excel+list
+
+[2] GitHub - Anni95-bot / foldermaker
+    https://github.com/Anni95-bot/foldermaker
