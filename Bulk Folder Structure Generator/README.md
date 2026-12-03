@@ -1,4 +1,5 @@
-Bulk Folder Structure Generator
+
+
 Student and project
 Student: Vahora Safura Sohelbhai
 Enrollment id: 2404350300
