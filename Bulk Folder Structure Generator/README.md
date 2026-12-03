@@ -4,17 +4,20 @@ Student and project
 Student: Vahora Safura Sohelbhai
 Enrollment id: 2404350300
 Project type: File automation
-Purpose and expected result
+
+Purpose and expected result:-
+
 The tool reads a template describing folders, subfolders, and optional starter documents, then creates the structure inside a user-selected destination. It should show a dry-run preview first and avoid overwriting existing files.
 
-Main features
+Main features:-
+
 Read a folder plan from JSON or Excel.
 Validate names and parent-child relationships.
 Preview all folders and template documents to be created.
 Create the selected structure using safe path operations.
 Report existing paths, invalid entries, and files that could not be created.
 
-other features
+other features:-
 1.Dry-run perview+confirm:First it will show preview, then it will create.
 2.rollback/undo button:If wrong folders are created, delete all in one click.
 3.folder count &summary report:It will show how many created, skipped, and failed.
