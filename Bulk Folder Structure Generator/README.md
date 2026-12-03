@@ -31,3 +31,6 @@ References:-
 
 [2] GitHub - Anni95-bot / foldermaker
     https://github.com/Anni95-bot/foldermaker
+
+ [3] TrumpExcel - "Bulk Create Folders (and Subfolders) Using Excel List"
+    https://www.trumpexcel.com/bulk-create-folders-excel/ 
