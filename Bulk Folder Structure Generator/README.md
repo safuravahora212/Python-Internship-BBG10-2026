@@ -15,8 +15,8 @@ Create the selected structure using safe path operations.
 Report existing paths, invalid entries, and files that could not be created.
 
 other features
-1.Dry-run perview+confirm
-2.rollback/undo button
+1.Dry-run perview+confirm:First it will show preview, then it will create.
+2.rollback/undo button:If wrong folders are created, delete all in one click.
 3.folder count &summary report
 4.template save/load
 5.date/name variable
