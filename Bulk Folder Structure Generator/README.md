@@ -17,7 +17,7 @@ Report existing paths, invalid entries, and files that could not be created.
 other features
 1.Dry-run perview+confirm:First it will show preview, then it will create.
 2.rollback/undo button:If wrong folders are created, delete all in one click.
-3.folder count &summary report
-4.template save/load
-5.date/name variable
+3.folder count &summary report:It will show how many created, skipped, and failed.
+4.template save/load:Save the structure once, and load it anytime without typing again
+5.date/name variable: If you write {date}, it will automatically become today's date.
 
