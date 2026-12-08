@@ -1,0 +1,9 @@
+{
+  "root_name": "My_Course",
+  "folders": [
+    {"path": "Unit-1", "files": ["notes.txt"]},
+    {"path": "Unit-1/Assignments", "files": []},
+    {"path": "Unit-2", "files": ["notes.txt"]},
+    {"path": "Unit-2/Assignments", "files": []}
+  ]
+}
